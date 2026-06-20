@@ -1,7 +1,7 @@
 # requirements.in
 # VULNERABILITY DEMO: Intentionally outdated packages with known vulnerabilities
 Flask==1.1.0
-Werkzeug>=0.15
+Werkzeug>=3.1.6
 Jinja2>=2.10.1
 requests==2.18.4
 cryptography==2.3
