@@ -3,7 +3,7 @@
 Flask==1.1.0
 Werkzeug>=0.15
 Jinja2>=2.10.1
-requests==2.18.4
+requests==2.33.0
 cryptography==2.3
 django==1.11.0
 pyyaml==3.12
