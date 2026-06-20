@@ -30,7 +30,7 @@ jinja2==3.0.3
     # via
     #   -r requirements.in
     #   flask
-markupsafe==2.0.1
+markupsafe==3.0.3
     # via
     #   jinja2
     #   werkzeug
@@ -46,7 +46,7 @@ six==1.17.0
     # via cryptography
 urllib3==1.22
     # via requests
-werkzeug==2.0.3
+werkzeug==3.1.6
     # via
     #   -r requirements.in
     #   flask
