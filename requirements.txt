@@ -10,7 +10,7 @@ certifi==2024.12.14
     # via requests
 cffi==1.15.1
     # via cryptography
-chardet==3.0.4
+charset-normalizer==3.4.7
     # via requests
 click==8.0.4
     # via flask
@@ -31,20 +31,18 @@ jinja2==3.0.3
     #   -r requirements.in
     #   flask
 markupsafe==2.0.1
-    # via
-    #   jinja2
-    #   werkzeug
+    # via jinja2
 pycparser==2.21
     # via cffi
 pytz==2025.2
     # via django
 pyyaml==3.12
     # via -r requirements.in
-requests==2.18.4
+requests==2.33.0
     # via -r requirements.in
 six==1.17.0
     # via cryptography
-urllib3==1.22
+urllib3==2.7.0
     # via requests
 werkzeug==2.0.3
     # via
