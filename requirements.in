@@ -6,4 +6,4 @@ Jinja2>=2.10.1
 requests==2.18.4
 cryptography==2.3
 django==1.11.0
-pyyaml==3.12
+pyyaml==5.4
