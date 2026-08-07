@@ -4,26 +4,22 @@
 #
 #    pip-compile --output-file=requirements.txt requirements.in
 #
-asn1crypto==1.5.1
-    # via cryptography
 certifi==2024.12.14
     # via requests
-cffi==1.15.1
+cffi==2.1.1
     # via cryptography
 chardet==3.0.4
     # via requests
 click==8.0.4
     # via flask
-cryptography==2.3
+cryptography==50.0.0
     # via -r requirements.in
 django==1.11
     # via -r requirements.in
 flask==1.1.0
     # via -r requirements.in
 idna==2.6
-    # via
-    #   cryptography
-    #   requests
+    # via requests
 itsdangerous==2.0.1
     # via flask
 jinja2==3.0.3
@@ -31,9 +27,7 @@ jinja2==3.0.3
     #   -r requirements.in
     #   flask
 markupsafe==2.0.1
-    # via
-    #   jinja2
-    #   werkzeug
+    # via jinja2
 pycparser==2.21
     # via cffi
 pytz==2025.2
@@ -42,8 +36,6 @@ pyyaml==3.12
     # via -r requirements.in
 requests==2.18.4
     # via -r requirements.in
-six==1.17.0
-    # via cryptography
 urllib3==1.22
     # via requests
 werkzeug==2.0.3
